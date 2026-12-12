@@ -62,6 +62,7 @@
     "@types/sprintf-js": "^1.1.4",
     "esbuild": "^0.28.2",
     "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-prettier": "^5.5.7",
     "globals": "^17.15.0",
     "jest": "^30.5.2",
