@@ -7,10 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.1] - 2026-12-14
+
 ### Changed
 
 - Bump dependencies
 - Remove obsolete pnpm overrides
+
+### Fixed
+
+- Fix audit issues
 
 ## [1.5.0] - 2026-11-12
 
@@ -117,7 +123,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 First release.
 
-[unreleased]: https://github.com/codedsolar/slack-action/compare/v1.5.0...HEAD
+[unreleased]: https://github.com/codedsolar/slack-action/compare/v1.5.1...HEAD
+[1.5.1]: https://github.com/codedsolar/slack-action/compare/v1.5.0...v1.5.1
 [1.5.0]: https://github.com/codedsolar/slack-action/compare/v1.4.1...v1.5.0
 [1.4.1]: https://github.com/codedsolar/slack-action/compare/v1.4.0...v1.4.1
 [1.4.0]: https://github.com/codedsolar/slack-action/compare/v1.3.0...v1.4.0
